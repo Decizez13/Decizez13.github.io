@@ -1,5 +1,5 @@
 ---
-title: Kayra Arabacı
+title: C. Kayra Arabacı
 ---
 
 # Hi, I'm Kayra 👋
